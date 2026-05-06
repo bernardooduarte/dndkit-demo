@@ -1,0 +1,15 @@
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  gap: 24px;
+  font-family: system-ui, sans-serif;
+}
+
+.box {
+  padding: 24px 32px;
+  border: 2px solid #333;
+  border-radius: 12px;
+  background: white;
+  cursor: grab;
+}
